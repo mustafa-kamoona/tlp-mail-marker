@@ -41,7 +41,7 @@
     "e2e:thunderbird": "node tests/thunderbird/run.mjs"
   },
   "devDependencies": {
-    "@types/chrome": "^0.3.8",
+    "@types/chrome": "^0.3.9",
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
